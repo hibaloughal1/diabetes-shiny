@@ -1,0 +1,5 @@
+partition,diabetes,n
+train,neg,390
+train,pos,224
+test,neg,98
+test,pos,56

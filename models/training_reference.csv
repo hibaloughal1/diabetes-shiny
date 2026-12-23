@@ -1,0 +1,9 @@
+variable,median,min,max
+age,29,21,81
+glucose,119,57,199
+insulin,120,14,846
+mass,32.8,18.2,59.4
+pedigree,0.38,0.088,2.42
+pregnant,3,0,13
+pressure,74,24,108
+triceps,30,7,63

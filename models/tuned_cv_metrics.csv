@@ -1,0 +1,17 @@
+model,.metric,.estimator,mean,n,std_err,.config
+Tuned_Random_Forest,accuracy,binary,0.7621884579501533,5,0.012564383319673293,pre0_mod3_post0
+Tuned_Random_Forest,brier_class,binary,0.16654470105450597,5,0.005856395863051012,pre0_mod3_post0
+Tuned_Random_Forest,f_meas,binary,0.6411154177433247,5,0.013600278238402526,pre0_mod3_post0
+Tuned_Random_Forest,pr_auc,binary,0.7108702284079309,5,0.025741844759624908,pre0_mod3_post0
+Tuned_Random_Forest,precision,binary,0.7182703197337343,5,0.028790539693177887,pre0_mod3_post0
+Tuned_Random_Forest,roc_auc,binary,0.8129305879305879,5,0.012429315231780669,pre0_mod3_post0
+Tuned_Random_Forest,sensitivity,binary,0.5803030303030303,5,0.005263198169742632,pre0_mod3_post0
+Tuned_Random_Forest,specificity,binary,0.8666666666666667,5,0.018400897556932465,pre0_mod3_post0
+Tuned_XGBoost,accuracy,binary,0.74916699986672,5,0.00497350610610297,pre0_mod05_post0
+Tuned_XGBoost,brier_class,binary,0.17201158858941692,5,0.004433140376831253,pre0_mod05_post0
+Tuned_XGBoost,f_meas,binary,0.5921004366618402,5,0.01650561665437912,pre0_mod05_post0
+Tuned_XGBoost,pr_auc,binary,0.7071974538118522,5,0.02821466879323966,pre0_mod05_post0
+Tuned_XGBoost,precision,binary,0.7392859112213951,5,0.04029067766745598,pre0_mod05_post0
+Tuned_XGBoost,roc_auc,binary,0.8100712250712251,5,0.014988767530547816,pre0_mod05_post0
+Tuned_XGBoost,sensitivity,binary,0.5043434343434343,5,0.034374466075381506,pre0_mod05_post0
+Tuned_XGBoost,specificity,binary,0.8897435897435897,5,0.02242673805709731,pre0_mod05_post0

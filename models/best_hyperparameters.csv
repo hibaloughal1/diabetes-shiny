@@ -1,0 +1,9 @@
+model,hyperparameter,value
+Tuned_Random_Forest,mtry,2
+Tuned_Random_Forest,min_n,20
+Tuned_XGBoost,trees,633
+Tuned_XGBoost,tree_depth,2
+Tuned_XGBoost,learn_rate,0.003125
+Tuned_XGBoost,loss_reduction,1.104e-10
+Tuned_XGBoost,min_n,5
+Tuned_XGBoost,mtry,4

@@ -1,0 +1,5 @@
+Prediction,Truth,Freq
+neg,neg,86
+pos,neg,12
+neg,pos,30
+pos,pos,26
